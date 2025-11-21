@@ -195,7 +195,7 @@ For further assistance, feel free to open an issue in the GitHub repository.
 ---
 ![MIT License](https://img.shields.io/badge/LICENSE-MIT-00C853?style=for-the-badge)
 
-This project is licensed under the **MIT License**, allowing open use, modification, distribution, and commercial usage, with attribution and no warranty.
+This project is licensed under the **MIT License**, allowing open use, modification, distribution, and commercial usage, with attribution.
 
 
 ---
